@@ -1,0 +1,57 @@
+Toggle bookmark ↔ favourite should change icon to heart
+Bookmark/favourite icon on /saved page should update based on user action
+Remove “favourite” section from sidebar (no longer required)
+Store all constants and credentials in utility/constant files (no hardcoding)
+Make entire app UI responsive (mobile + desktop)
+Sidebar navigation should be smooth
+Maintain consistent font style and colors across all pages
+Improve header background color for better contrast with body
+Add sample bookmark and favourite verses
+Fix issue: “favourite” section still visible on home page sidebar
+Increase height of input field on home page (multi-line support for long prompts)
+Add left padding to “First Name” and “Last Name” fields on signup page
+Remove dependency on localStorage if present
+Display verse number at top-right on verse detail page
+Add right margin to image and chapter name for proper alignment with nav grid
+Add logout icon to logout button
+Fix issue: two user initials are displayed
+Modify search/chat bar to support multi-line input
+Issues & Fixes
+Fix logout functionality issues
+Fix AI chatbot interaction issues
+On logout:
+Clear all data from localStorage
+Chatbot:
+Show “Regenerate” only for latest response
+On regenerate → call same API with prompt + regeneration prefix
+Show loading spinner/waiting message until response is received
+Pending Work / Enhancements
+Include logged-in user’s name (via Firebase) in agent API calls
+Show loading spinner across app until response/data is ready
+Ensure spinner UI matches existing design
+On clicking “New Chat” → refresh and navigate to /home
+On grid page:
+Store last viewed chapter in localStorage
+Use it for “Daily Reflection” card
+If not available → hide card and adjust layout
+Fix /saved page:
+Bookmark section should only show bookmark items (default)
+Favourite section should only show favourite items
+UI/UX Improvements
+Improve chat input bar UI (font, spacing, usability)
+Add proper placeholders/skeleton loaders while fetching verses
+During bookmark/favourite actions:
+Show loading/blur state until success
+Show alert on failure
+Verse Page Improvements
+Format verse label as:
+“6.3 - Bhagavad Gita - Chapter 6, Verse 3”
+Add section headers (Sanskrit, English, etc.) instead of stacked layout
+Increase header font size (should be larger than content)
+Improve font style of verse label header
+Add breadcrumb navigation
+Use chevron (>) instead of slash (/) in breadcrumb
+Bug Fix
+Fix login issue:
+Error alert appears even with correct credentials
+User only navigates after refresh (should redirect properly)

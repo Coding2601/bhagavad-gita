@@ -1,0 +1,89 @@
+// Global design tokens: colors, radii, spacing, typography (imported into base.scss).
+:root {
+  --color-primary: #0f3a8a;
+  --color-primary-700: #0a2f74;
+  --color-background: #fcfcfa;
+  --color-sidebar: #f6f1e7;
+  --color-text: #081833;
+  --color-text-muted: #667085;
+  --color-border: #e8ecf4;
+  --color-card: #ffffff;
+  --color-shadow: rgba(13, 39, 80, 0.08);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+
+  /* Sign up / auth (shared tokens for login, forgot password later) */
+  --auth-page-bg: #eef2f8;
+  --auth-page-bg-accent: #e8ecf4;
+  --auth-card-max-width: 420px;
+  --auth-card-padding: 32px;
+  --auth-card-padding-mobile: 24px;
+  --auth-card-radius: var(--radius-lg);
+  --auth-card-shadow: 0 24px 48px var(--color-shadow), 0 0 0 1px rgba(8, 24, 51, 0.04);
+  --auth-title-size: 1.75rem;
+  --auth-title-weight: 700;
+  --auth-title-tracking: -0.02em;
+  --auth-subtitle-size: 0.9375rem;
+  --auth-subtitle-line-height: 1.5;
+  --auth-field-gap: 20px;
+  --auth-input-height: 48px;
+  --auth-input-radius: var(--radius-md);
+  --auth-input-border: 1px solid var(--color-border);
+  --auth-input-border-focus: 1px solid var(--color-primary);
+  --auth-input-padding-x: 16px;
+  --auth-label-size: 0.875rem;
+  --auth-label-weight: 500;
+  --auth-error-size: 0.8125rem;
+  --auth-error-color: #b42318;
+  --auth-button-height: 48px;
+  --auth-footer-size: 0.875rem;
+
+  /* Sign up page — final mockup (50/50, beige panel, navy accents) */
+  --signup-brand-color: #0a1f44;
+  --signup-panel-bg: #faf7f2;
+  --signup-hero-min-height-sm: 200px;
+  --signup-card-max-width: 440px;
+  --signup-card-radius: 20px;
+  --signup-card-padding: 40px 40px 36px;
+  --signup-card-padding-mobile: 28px 22px 32px;
+  --signup-link-color: var(--signup-brand-color);
+  --signup-link-hover: #08162e;
+  --auth-focus-ring: rgba(15, 58, 138, 0.18);
+
+  /* Optional saffron button variant (legacy) */
+  --signup-accent: #e19a0f;
+  --signup-accent-hover: #c5850c;
+  --signup-accent-text-on: #1c1408;
+
+  /* Header colors for contrast */
+  --color-header-bg: #ffffff;
+  --color-header-gradient-start: #ffffff;
+  --color-header-gradient-end: #f8f9fb;
+  --color-header-border: #f0f3f8;
+
+  /* Responsive breakpoints */
+  --breakpoint-mobile: 480px;
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1024px;
+  --breakpoint-large: 1280px;
+
+  /* Smooth transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-smooth: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
